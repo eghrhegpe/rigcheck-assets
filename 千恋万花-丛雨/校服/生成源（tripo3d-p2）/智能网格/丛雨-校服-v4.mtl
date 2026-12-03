@@ -1,0 +1,18 @@
+# File produced by Beijing VAST-fe2c53be-f3ab-4964-967e-64b19b387c91-AIGC Content
+
+newmtl Material_e85b1c87_ad4c_4e98_b31e_170c9750f0f7
+Kd 0.80000001 0.80000001 0.80000001
+Ka 0.00000000 0.00000000 0.00000000
+Ks 0.80000001 0.80000001 0.80000001
+Ke 0.00000000 0.00000000 0.00000000
+Tf 0.00000000 0.00000000 0.00000000
+d 1.00000000
+illum 1
+map_Kd 丛雨-校服-v4_basecolor.jpg
+map_Kn 丛雨-校服-v4_normal.jpg
+norm 丛雨-校服-v4_normal.jpg
+map_Bump 丛雨-校服-v4_normal.jpg
+bump -bm 1.000000 丛雨-校服-v4_normal.jpg
+map_Pr 丛雨-校服-v4_roughness.jpg
+map_Pm 丛雨-校服-v4_metallic.jpg
+
