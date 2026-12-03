@@ -1,0 +1,16 @@
+# Blender 5.0.1 MTL File: 'None'
+# www.blender.org
+
+newmtl tripo_mat_1ea7f1a0-5cea-44fb-a8df-ace1fd58d360
+Ka 1.000000 1.000000 1.000000
+Ks 0.500000 0.500000 0.500000
+Ke 0.000000 0.000000 0.000000
+Ni 1.500000
+d 1.000000
+illum 3
+map_Kd 常陆茉子-校服4-v1_tripo_rgb_618d5f39-aa97-4bb3-b14b-7699b01d8918.jpg
+map_Ns 常陆茉子-校服4-v1_常陆茉子-校服4_roughness.jpg
+map_Pr 常陆茉子-校服4-v1_常陆茉子-校服4_roughness.jpg
+map_refl 常陆茉子-校服4-v1_常陆茉子-校服4_metallic.jpg
+map_Pm 常陆茉子-校服4-v1_常陆茉子-校服4_metallic.jpg
+map_Bump -bm 1.000000 常陆茉子-校服4-v1_tripo_normal_f1c9edb3-47fd-40a2-9ef5-f315ee3f8d4e.jpg

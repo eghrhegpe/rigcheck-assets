@@ -1,0 +1,18 @@
+# File produced by Beijing VAST-523962e7-e205-48d2-9f57-fbf476ed865a-AIGC Content
+
+newmtl tripo_52f7349e_8143_4397_865e_d36175f3605d
+Kd 0.80000001 0.80000001 0.80000001
+Ka 0.00000000 0.00000000 0.00000000
+Ks 0.80000001 0.80000001 0.80000001
+Ke 0.00000000 0.00000000 0.00000000
+Tf 0.00000000 0.00000000 0.00000000
+d 1.00000000
+illum 1
+map_Kd 千恋万花-朝武芳乃-v1_千恋万花-朝武芳乃_basecolor.jpg
+map_Kn 千恋万花-朝武芳乃-v1_千恋万花-朝武芳乃_normal.jpg
+norm 千恋万花-朝武芳乃-v1_千恋万花-朝武芳乃_normal.jpg
+map_Bump -bm 1.000000 千恋万花-朝武芳乃-v1_千恋万花-朝武芳乃_normal.jpg
+bump -bm 1.000000 千恋万花-朝武芳乃-v1_千恋万花-朝武芳乃_normal.jpg
+map_Pr 千恋万花-朝武芳乃-v1_千恋万花-朝武芳乃_roughness.jpg
+map_Pm 千恋万花-朝武芳乃-v1_千恋万花-朝武芳乃_metallic.jpg
+

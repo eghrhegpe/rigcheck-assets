@@ -1,0 +1,18 @@
+# File produced by Beijing VAST-17321b68-0961-4daa-9ff0-f664a99ab36f-AIGC Content
+
+newmtl Material_tripo_75580881_9e5e_41c7_bd95_7c4de56dac06
+Kd 0.80000001 0.80000001 0.80000001
+Ka 0.00000000 0.00000000 0.00000000
+Ks 0.80000001 0.80000001 0.80000001
+Ke 0.00000000 0.00000000 0.00000000
+Tf 0.00000000 0.00000000 0.00000000
+d 1.00000000
+illum 1
+map_Kd 常陆茉子-休闲服-v1su_4K_basecolor.jpg
+map_Kn 常陆茉子-休闲服-v1su_4K_normal.jpg
+norm 常陆茉子-休闲服-v1su_4K_normal.jpg
+map_Bump -bm 1.000000 常陆茉子-休闲服-v1su_4K_normal.jpg
+bump -bm 1.000000 常陆茉子-休闲服-v1su_4K_normal.jpg
+map_Pr 常陆茉子-休闲服-v1su_4K_roughness.jpg
+map_Pm 常陆茉子-休闲服-v1su_4K_metallic.jpg
+

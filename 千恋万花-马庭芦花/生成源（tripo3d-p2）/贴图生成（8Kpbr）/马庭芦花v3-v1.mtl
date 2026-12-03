@@ -1,0 +1,16 @@
+# Blender 5.0.1 MTL File: 'None'
+# www.blender.org
+
+newmtl tripo_mat_45dfeafa-dfdd-4d7b-917c-9bed189edffa
+Ka 1.000000 1.000000 1.000000
+Ks 0.500000 0.500000 0.500000
+Ke 0.000000 0.000000 0.000000
+Ni 1.500000
+d 1.000000
+illum 3
+map_Kd 马庭芦花v3-v1_tripo_rgb_92b15838-1d32-4bc4-90a3-867e35c94419.jpg
+map_Ns 马庭芦花v3-v1_马庭芦花v3_roughness.jpg
+map_Pr 马庭芦花v3-v1_马庭芦花v3_roughness.jpg
+map_refl 马庭芦花v3-v1_马庭芦花v3_metallic.jpg
+map_Pm 马庭芦花v3-v1_马庭芦花v3_metallic.jpg
+map_Bump -bm 1.000000 马庭芦花v3-v1_tripo_normal_726adede-1170-4675-895c-d8f66fd82654.jpg
