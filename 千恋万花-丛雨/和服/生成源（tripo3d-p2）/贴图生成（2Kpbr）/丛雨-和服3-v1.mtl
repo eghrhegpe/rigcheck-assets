@@ -1,0 +1,19 @@
+# File produced by Beijing VAST-16963ada-4e34-4365-b0f3-26e4b1b19655-AIGC Content
+
+newmtl Material_tripo_6efeee25_9476_4440_ba6c_1656ad98d3e2
+Kd 0.80000001 0.80000001 0.80000001
+Ka 0.00000000 0.00000000 0.00000000
+Ks 0.80000001 0.80000001 0.80000001
+Ke 0.00000000 0.00000000 0.00000000
+Tf 0.00000000 0.00000000 0.00000000
+d 1.00000000
+illum 1
+map_Kd 丛雨-和服3-v1_丛雨-和服3_basecolor.jpg
+map_Kn 丛雨-和服3-v1_丛雨-和服3_normal.jpg
+norm 丛雨-和服3-v1_丛雨-和服3_normal.jpg
+map_Bump -bm 1.000000 丛雨-和服3-v1_丛雨-和服3_normal.jpg
+bump -bm 1.000000 丛雨-和服3-v1_丛雨-和服3_normal.jpg
+
+map_Pr 丛雨-和服3-v1_丛雨-和服3_roughness.jpg
+map_Pm 丛雨-和服3-v1_丛雨-和服3_metallic.jpg
+

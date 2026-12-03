@@ -1,0 +1,96 @@
+{
+  "schema": "s35-bridge-check/v1",
+  "asset": "千恋万花-朝武芳乃",
+  "outfit": "私服",
+  "updated": "2026-12-04",
+  "note": "人工确认的 S3.5（UV→贴图桥）状态；GUI 只展示，不自动宣布通过。判据出处：skill/references/web-uv-texture.md 停止条件 + s3.5-texture.md 四视图观感五项。status=pass/missing/partial/na；how 是补法，不是命令清单。2026-12-01 深夜：网页版导出误写「居家服」已改为「私服-v4-2k/4k」，FBX 内部纹理路径同步改写；basecolor 已到手，PBR 三图仍缺。2026-12-04：旧版 fourview 汇总项按 skill 五项清单拆成 fv_* 逐项 id（docs/1007），五项均未做，待贴图落盘后逐项问用户写回。",
+  "authoritative_source": "私服/生成源（tripo3d-p2）/智能UV/朝武芳乃-私服-v4-uv.glb",
+  "authoritative_preview": "私服/生成源（tripo3d-p2）/智能UV/uv-layout.png",
+  "uv_reading": "_rigcheck/reports/uv/千恋万花-朝武芳乃/fangnai_sifu_v4_uv.json",
+  "checks": [
+    {
+      "id": "uv_saved",
+      "label": "UV 布局已生成并落盘",
+      "status": "pass",
+      "detail": "生成端导出带 UV 网格：vt=33257、UV 岛 390（glb_uv_peek rev 2026-12-01b）",
+      "how": null
+    },
+    {
+      "id": "utilization",
+      "label": "UV 空间利用率已记录",
+      "status": "missing",
+      "detail": "四张 layout 图只能目视，像素连通域数不是利用率；无生成端 Utilization 读数",
+      "how": "回 Tripo Studio → UV 面板读 Utilization，截图或数值写进本文件 detail"
+    },
+    {
+      "id": "seam_visible",
+      "label": "可见区接缝位置已检查",
+      "status": "missing",
+      "detail": "尚未点 UV 岛反向高亮模型面核对领口/袖口接缝",
+      "how": "Tripo UV 面板点岛反向高亮，四视图核对；记录接缝落在不可见区的位置"
+    },
+    {
+      "id": "texture_res",
+      "label": "贴图分辨率档位已定",
+      "status": "partial",
+      "detail": "basecolor 2K+4K 两档已归档：私服/生成源（tripo3d-p2）/贴图生成（2K）/朝武芳乃-私服-v4-2k.* 与 贴图生成（4K）/朝武芳乃-私服-v4-4k.*；档位未最终拍板。原错名「居家服」已修，FBX 内嵌路径同步，2K MTL 已补 map_Kd。UV 岛 390、texel 极差 10.4x（反投不可）",
+      "how": "按 2K/4K/8K 决策表定档（常规角色 4K）；UV 碎则先重展，别加分辨率"
+    },
+    {
+      "id": "delight",
+      "label": "去光照开关已决定",
+      "status": "missing",
+      "detail": "无贴图，Remove Lighting 开关未定",
+      "how": "游戏多场景复用→开（干净基础色）；渲染/VFX 要保留光照风格→关；两版都想要就都出"
+    },
+    {
+      "id": "pbr_set",
+      "label": "PBR 四件套已落盘",
+      "status": "missing",
+      "detail": "Base Color 已有 2K+4K 两版；Normal / Roughness / Metallic 三张仍缺（GLB 实测 images=1）",
+      "how": "回 Tripo Studio 生成 PBR 四件套，归档到 私服/生成源（tripo3d-p2）/贴图生成（4K）/，并把路径写进本文件"
+    },
+    {
+      "id": "fv_seam_slip",
+      "label": "接缝错位",
+      "status": "missing",
+      "detail": "首版贴图未出，无法做四视图接缝复核",
+      "how": "贴图落盘后渲染正/侧/背/q34 四视图，逐项问用户；有嫌疑记 status=partial + 部位，不确定同样记 partial 留用户再定"
+    },
+    {
+      "id": "fv_color_shift",
+      "label": "颜色跑位",
+      "status": "missing",
+      "detail": "首版贴图未出，无法做四视图颜色复核",
+      "how": "同一部件在正/侧/背/q34 各视图颜色是否一致，别单视角过就放行"
+    },
+    {
+      "id": "fv_crosstalk",
+      "label": "串色（非对称互叠）",
+      "status": "missing",
+      "detail": "首版贴图未出，无法检查跨壳串色",
+      "how": "发→脸/脖子、肩部白羽片这类跨壳串白/串色；非对称互叠才算嫌疑，左右对称的不算（docs/721/727）"
+    },
+    {
+      "id": "fv_blur_area",
+      "label": "糊（低密度岛合计面积）",
+      "status": "missing",
+      "detail": "首版贴图未出，无法检查贴图糊区",
+      "how": "「会糊」必须带合计占表面面积口径，不数「几个糊岛」（docs/119 末节口径修正）"
+    },
+    {
+      "id": "fv_fourview_consist",
+      "label": "四视图一致性",
+      "status": "missing",
+      "detail": "首版贴图未出，无法做整圈四视图复核",
+      "how": "整圈四视图拼起来部件、花纹、分色是否同一版，防单视图碰巧过得去"
+    },
+    {
+      "id": "source_registered",
+      "label": "权威源 UV 读数已进 GUI",
+      "status": "pass",
+      "detail": "fangnai_sifu_v4_uv.json 已落 _rigcheck/reports/uv/千恋万花-朝武芳乃/，UV 页表可见",
+      "how": null
+    }
+  ]
+}
