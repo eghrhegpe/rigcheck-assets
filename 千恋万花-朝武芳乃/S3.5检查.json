@@ -5,6 +5,7 @@
   "updated": "2026-12-04",
   "note": "人工确认的 S3.5（UV→贴图桥）状态；GUI 只展示，不自动宣布通过。判据出处：skill/references/web-uv-texture.md 停止条件 + s3.5-texture.md 四视图观感五项。status=pass/missing/partial/na；how 是补法，不是命令清单。2026-12-01 深夜：网页版导出误写「居家服」已改为「私服-v4-2k/4k」，FBX 内部纹理路径同步改写；basecolor 已到手，PBR 三图仍缺。2026-12-04：旧版 fourview 汇总项按 skill 五项清单拆成 fv_* 逐项 id（docs/1007），五项均未做，待贴图落盘后逐项问用户写回。",
   "authoritative_source": "私服/生成源（tripo3d-p2）/智能UV/朝武芳乃-私服-v4-uv.glb",
+  "authoritative_preview": "私服/生成源（tripo3d-p2）/智能UV/uv-layout.png",
   "uv_reading": "_rigcheck/reports/uv/千恋万花-朝武芳乃/fangnai_sifu_v4_uv.json",
   "checks": [
     {
