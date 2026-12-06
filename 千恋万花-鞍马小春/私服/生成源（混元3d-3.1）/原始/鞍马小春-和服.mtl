@@ -1,0 +1,10 @@
+newmtl Material
+Kd 0.800 0.800 0.800
+Ke 0.000 0.000 0.000
+Ni 1.500
+d 1.0
+illum 2
+map_Kd ../贴图生成（4Kpbr-混元）/texture_pbr_20250901_basecolor.webp
+map_Pm ../贴图生成（4Kpbr-混元）/texture_pbr_20250901_metallic.webp
+map_Pr ../贴图生成（4Kpbr-混元）/texture_pbr_20250901_roughness.webp
+map_Bump -bm 1.0 ../贴图生成（4Kpbr-混元）/texture_pbr_20250901_normal.webp
