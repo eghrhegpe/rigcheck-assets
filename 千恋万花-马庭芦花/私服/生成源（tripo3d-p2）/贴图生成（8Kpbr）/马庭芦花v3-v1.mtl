@@ -1,0 +1,16 @@
+# Blender 5.0.1 MTL File: 'None'
+# www.blender.org
+
+newmtl tripo_mat_45dfeafa-dfdd-4d7b-917c-9bed189edffa
+Ka 1.000000 1.000000 1.000000
+Ks 0.500000 0.500000 0.500000
+Ke 0.000000 0.000000 0.000000
+Ni 1.500000
+d 1.000000
+illum 3
+map_Kd ../贴图生成（4Kpbr-基色8K）/马庭芦花v3-v1_basecolor.jpg
+map_Ns ../贴图生成（4Kpbr-基色8K）/马庭芦花v3-v1_roughness.jpg
+map_Pr ../贴图生成（4Kpbr-基色8K）/马庭芦花v3-v1_roughness.jpg
+map_refl ../贴图生成（4Kpbr-基色8K）/马庭芦花v3-v1_metallic.jpg
+map_Pm ../贴图生成（4Kpbr-基色8K）/马庭芦花v3-v1_metallic.jpg
+map_Bump -bm 1.000000 ../贴图生成（4Kpbr-基色8K）/马庭芦花v3-v1_normal.jpg
