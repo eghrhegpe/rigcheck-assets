@@ -1,0 +1,18 @@
+# File produced by Beijing VAST-5799eee2-aebc-438d-a328-de092c9000bb-AIGC Content
+
+newmtl tripo_1215a1a5_cffb_473f_933b_2df6401efb57_material
+Kd 0.80000001 0.80000001 0.80000001
+Ka 0.00000000 0.00000000 0.00000000
+Ks 0.80000001 0.80000001 0.80000001
+Ke 0.00000000 0.00000000 0.00000000
+Tf 0.00000000 0.00000000 0.00000000
+d 1.00000000
+illum 1
+map_Kd ../贴图生成（2Kpbr-基色4K-粗糙4K-金属4K）/朝武芳乃-居家服-v4_basecolor.jpg
+map_Kn ../贴图生成（2Kpbr-基色4K-粗糙4K-金属4K）/朝武芳乃-居家服-v4_normal.webp
+norm ../贴图生成（2Kpbr-基色4K-粗糙4K-金属4K）/朝武芳乃-居家服-v4_normal.webp
+map_Bump -bm 1.000000 ../贴图生成（2Kpbr-基色4K-粗糙4K-金属4K）/朝武芳乃-居家服-v4_normal.webp
+bump -bm 1.000000 ../贴图生成（2Kpbr-基色4K-粗糙4K-金属4K）/朝武芳乃-居家服-v4_normal.webp
+map_Pr ../贴图生成（2Kpbr-基色4K-粗糙4K-金属4K）/朝武芳乃-居家服-v4_roughness.jpg
+map_Pm ../贴图生成（2Kpbr-基色4K-粗糙4K-金属4K）/朝武芳乃-居家服-v4_metallic.jpg
+
