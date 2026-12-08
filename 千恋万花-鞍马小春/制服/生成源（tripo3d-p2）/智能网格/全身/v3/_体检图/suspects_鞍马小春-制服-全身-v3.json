@@ -1,0 +1,25 @@
+{
+ "file": "rigcheck-assets/千恋万花-鞍马小春/制服/生成源（tripo3d-p2）/智能网格/全身/v3/鞍马小春-制服-全身-v3.glb",
+ "parts": 47,
+ "suspects": [
+  {
+   "faces": 97,
+   "verts": 52,
+   "topo": "multi",
+   "boundary_loops": 3,
+   "chi": -1,
+   "hole_ratio": 0.12,
+   "nm_ratio": 0.058,
+   "y_band": 0.98,
+   "bbox": [
+    0.087,
+    0.115,
+    0.96,
+    1.0,
+    -0.042,
+    -0.008
+   ],
+   "suspect": "非流形6%"
+  }
+ ]
+}

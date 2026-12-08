@@ -1,0 +1,25 @@
+{
+ "file": "rigcheck-assets/千恋万花-鞍马小春/制服/生成源（tripo3d-p2）/智能网格/全身/局部重试实验/v2-颈下颌-01/鞍马小春-制服-全身-v2-重试.glb",
+ "parts": 41,
+ "suspects": [
+  {
+   "faces": 201,
+   "verts": 111,
+   "topo": "multi",
+   "boundary_loops": 3,
+   "chi": 1,
+   "hole_ratio": 0.2,
+   "nm_ratio": 0.189,
+   "y_band": 0.86,
+   "bbox": [
+    0.073,
+    0.08,
+    0.847,
+    0.873,
+    -0.038,
+    -0.019
+   ],
+   "suspect": "非流形19%"
+  }
+ ]
+}

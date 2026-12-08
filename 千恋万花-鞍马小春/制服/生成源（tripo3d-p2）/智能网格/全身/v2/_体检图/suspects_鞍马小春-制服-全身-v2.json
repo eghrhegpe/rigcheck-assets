@@ -1,0 +1,63 @@
+{
+ "file": "rigcheck-assets/千恋万花-鞍马小春/制服/生成源（tripo3d-p2）/智能网格/全身/v2/鞍马小春-制服-全身-v2.glb",
+ "parts": 48,
+ "suspects": [
+  {
+   "faces": 184,
+   "verts": 102,
+   "topo": "multi",
+   "boundary_loops": 2,
+   "chi": 14,
+   "hole_ratio": 0.3,
+   "nm_ratio": 0.471,
+   "y_band": 0.84,
+   "bbox": [
+    0.082,
+    0.097,
+    0.831,
+    0.842,
+    -0.012,
+    0.012
+   ],
+   "suspect": "非流形47%"
+  },
+  {
+   "faces": 4,
+   "verts": 6,
+   "topo": "disc",
+   "boundary_loops": 1,
+   "chi": 1,
+   "hole_ratio": 0.86,
+   "nm_ratio": 0.0,
+   "y_band": 0.87,
+   "bbox": [
+    0.059,
+    0.059,
+    0.865,
+    0.879,
+    0.01,
+    0.021
+   ],
+   "suspect": "薄壳"
+  },
+  {
+   "faces": 4,
+   "verts": 6,
+   "topo": "disc",
+   "boundary_loops": 1,
+   "chi": 1,
+   "hole_ratio": 0.86,
+   "nm_ratio": 0.0,
+   "y_band": 0.87,
+   "bbox": [
+    0.059,
+    0.059,
+    0.865,
+    0.879,
+    -0.021,
+    -0.01
+   ],
+   "suspect": "薄壳"
+  }
+ ]
+}

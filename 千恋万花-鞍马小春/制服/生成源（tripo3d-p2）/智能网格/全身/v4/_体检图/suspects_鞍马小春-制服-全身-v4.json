@@ -1,0 +1,120 @@
+{
+ "file": "rigcheck-assets/千恋万花-鞍马小春/制服/生成源（tripo3d-p2）/智能网格/全身/v4/鞍马小春-制服-全身-v4.glb",
+ "parts": 55,
+ "suspects": [
+  {
+   "faces": 3381,
+   "verts": 1762,
+   "topo": "multi",
+   "boundary_loops": 13,
+   "chi": 0,
+   "hole_ratio": 0.06,
+   "nm_ratio": 0.036,
+   "y_band": 0.89,
+   "bbox": [
+    -0.039,
+    0.099,
+    0.798,
+    0.983,
+    -0.067,
+    0.067
+   ],
+   "suspect": "非流形4%"
+  },
+  {
+   "faces": 173,
+   "verts": 108,
+   "topo": "tube",
+   "boundary_loops": 2,
+   "chi": 0,
+   "hole_ratio": 0.27,
+   "nm_ratio": 0.028,
+   "y_band": 0.04,
+   "bbox": [
+    0.068,
+    0.083,
+    0.022,
+    0.049,
+    -0.076,
+    -0.032
+   ],
+   "suspect": "非流形3%"
+  },
+  {
+   "faces": 76,
+   "verts": 52,
+   "topo": "disc",
+   "boundary_loops": 1,
+   "chi": 2,
+   "hole_ratio": 0.45,
+   "nm_ratio": 0.154,
+   "y_band": 0.87,
+   "bbox": [
+    0.025,
+    0.04,
+    0.86,
+    0.881,
+    0.014,
+    0.046
+   ],
+   "suspect": "非流形15%"
+  },
+  {
+   "faces": 76,
+   "verts": 51,
+   "topo": "disc",
+   "boundary_loops": 1,
+   "chi": 1,
+   "hole_ratio": 0.45,
+   "nm_ratio": 0.157,
+   "y_band": 0.87,
+   "bbox": [
+    0.025,
+    0.04,
+    0.86,
+    0.881,
+    -0.046,
+    -0.014
+   ],
+   "suspect": "非流形16%"
+  },
+  {
+   "faces": 84,
+   "verts": 45,
+   "topo": "disc",
+   "boundary_loops": 1,
+   "chi": 2,
+   "hole_ratio": 0.04,
+   "nm_ratio": 0.022,
+   "y_band": 0.71,
+   "bbox": [
+    0.097,
+    0.12,
+    0.688,
+    0.741,
+    -0.021,
+    -0.002
+   ],
+   "suspect": "非流形2%"
+  },
+  {
+   "faces": 15,
+   "verts": 16,
+   "topo": "disc",
+   "boundary_loops": 1,
+   "chi": 1,
+   "hole_ratio": 0.94,
+   "nm_ratio": 0.0,
+   "y_band": 0.86,
+   "bbox": [
+    0.079,
+    0.079,
+    0.863,
+    0.866,
+    0.021,
+    0.023
+   ],
+   "suspect": "薄壳"
+  }
+ ]
+}
