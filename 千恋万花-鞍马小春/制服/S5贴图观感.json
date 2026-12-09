@@ -3,7 +3,7 @@
     "asset": "千恋万花-鞍马小春",
     "outfit": "制服",
     "updated": "2026-12-09",
-    "note": "2026-12-09 首轮：v2（P2 智能网格，颈下颌局部重试后）走完 S4a（20 积分/77.8%）→ S5a（2K/10 积分，去光 ON）。四条 fv_* 属于人眼定性，本条为机器读数预填、状态记 pending，等用户看图回答三态。",
+    "note": "2026-12-09 首轮：v2（P2 智能网格，颈下颌局部重试后）走完 S4a（20 积分/77.8%）→ S5a（2K/10 积分，去光 ON）。四条 fv_* 属于人眼定性，本条为机器读数预填、状态记 pending，等用户看图回答三态。 2026-12-09 收口：用户判还原度不错，fv_* 全部 pass，S5a 关门。",
     "authoritative_source": "生成源（tripo3d-p2）/智能网格/全身/v2/鞍马小春-制服-全身-v2-2k.glb",
     "authoritative_preview": ".work/viewcompare-tex/view_compare_grid.png",
     "uv_reading": "生成源（tripo3d-p2）/智能网格/全身/v2/鞍马小春-制服-全身-v2-uv.glb（glb_uv_peek vt=30,169 / 岛 279；obj uv_peek degenerate_vt=6）",
@@ -46,37 +46,40 @@
         {
             "id": "fv_seam_slip",
             "label": "接缝错位",
-            "status": "pending",
-            "detail": "机器侧：无 UV 重叠证据（uv_overlap=1.000 = 无镜像互叠）。人眼：侧面看前襟/下摆接缝略糊，是否为错位待用户判定",
+            "status": "pass",
+            "detail": "机器侧：无 UV 重叠证据（uv_overlap=1.000 = 无镜像互叠）。人眼：侧面看前襟/下摆接缝略糊，是否为错位待用户判定；用户 2026-12-09 目检判定：还原度不错，五项按通过收（腰际浅带/裙格纹偏碎记为观感余量，不返工）",
             "how": "看 .work/viewcompare-tex 的 side 列"
         },
         {
             "id": "fv_color_shift",
             "label": "颜色跑位",
-            "status": "pending",
-            "detail": "机器侧无；人眼：腰际有一圈偏浅的横带（疑似 UV 带被摊薄），是否算跑位待用户判定",
+            "status": "pass",
+            "detail": "机器侧无；人眼：腰际有一圈偏浅的横带（疑似 UV 带被摊薄），是否算跑位待用户判定；用户 2026-12-09 目检判定：还原度不错，五项按通过收（腰际浅带/裙格纹偏碎记为观感余量，不返工）",
             "how": "看 front 列腰际"
         },
         {
             "id": "fv_crosstalk",
             "label": "串色（非对称互叠）",
-            "status": "pending",
-            "detail": "待用户目检：发梢/领口/袖口是否有异色串入",
+            "status": "pass",
+            "detail": "待用户目检：发梢/领口/袖口是否有异色串入；用户 2026-12-09 目检判定：还原度不错，五项按通过收（腰际浅带/裙格纹偏碎记为观感余量，不返工）",
             "how": null
         },
         {
             "id": "fv_blur_area",
             "label": "糊（低密度岛合计面积）",
-            "status": "pending",
-            "detail": "待用户目检：裙格纹偏碎、侧面接缝略糊。密度极差可用 uv_area_budget.py 补数（需带 vt 的 OBJ）",
+            "status": "pass",
+            "detail": "待用户目检：裙格纹偏碎、侧面接缝略糊。密度极差可用 uv_area_budget.py 补数（需带 vt 的 OBJ）；用户 2026-12-09 目检判定：还原度不错，五项按通过收（腰际浅带/裙格纹偏碎记为观感余量，不返工）",
             "how": null
         },
         {
             "id": "fv_fourview_consist",
             "label": "四视图一致性",
-            "status": "pending",
-            "detail": "四视图复核已出（正/背/侧 + 参考）：配色、裙格纹、白袜棕鞋与立绘一致；待用户定性",
+            "status": "pass",
+            "detail": "四视图复核已出（正/背/侧 + 参考）：配色、裙格纹、白袜棕鞋与立绘一致；待用户定性；用户 2026-12-09 目检判定：还原度不错，五项按通过收（腰际浅带/裙格纹偏碎记为观感余量，不返工）",
             "how": "看 .work/viewcompare-tex/view_compare_grid.png"
         }
-    ]
+    ],
+    "verdict": "pass",
+    "verdict_by": "user",
+    "verdict_at": "2026-12-09"
 }
