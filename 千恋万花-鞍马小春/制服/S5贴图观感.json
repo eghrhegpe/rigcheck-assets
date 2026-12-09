@@ -1,0 +1,82 @@
+{
+    "schema": "s35-bridge-check/v1",
+    "asset": "千恋万花-鞍马小春",
+    "outfit": "制服",
+    "updated": "2026-12-09",
+    "note": "2026-12-09 首轮：v2（P2 智能网格，颈下颌局部重试后）走完 S4a（20 积分/77.8%）→ S5a（2K/10 积分，去光 ON）。四条 fv_* 属于人眼定性，本条为机器读数预填、状态记 pending，等用户看图回答三态。",
+    "authoritative_source": "生成源（tripo3d-p2）/智能网格/全身/v2/鞍马小春-制服-全身-v2-2k.glb",
+    "authoritative_preview": ".work/viewcompare-tex/view_compare_grid.png",
+    "uv_reading": "生成源（tripo3d-p2）/智能网格/全身/v2/鞍马小春-制服-全身-v2-uv.glb（glb_uv_peek vt=30,169 / 岛 279；obj uv_peek degenerate_vt=6）",
+    "checks": [
+        {
+            "id": "uv_saved",
+            "label": "UV 布局已生成并落盘",
+            "status": "pass",
+            "detail": "网页智能 UV → 展开（20 积分）→ 保存（按钮回落「展开 UV ● 20」即已保存）；导出 -uv.glb 1,573,288 B。glb 复读 vt=30,169 / 岛 279，与白模几何一致（三角 50,513）",
+            "how": null
+        },
+        {
+            "id": "utilization",
+            "label": "UV 空间利用率已记录",
+            "status": "pass",
+            "detail": "网页 UV 面板读数 77.8%；免费重试（3 次）未消耗",
+            "how": null
+        },
+        {
+            "id": "texture_res",
+            "label": "贴图分辨率档位已定",
+            "status": "partial",
+            "detail": "2K（10 积分）已落盘：2048×2048 POT✓、materials=1/textures=1/images=1/external=0、显存≈16 MB。4K/8K 未出；档位按用户口径（默认 2K，4K/8K 只走特写/贴图迁移）",
+            "how": "需要特写或贴图迁移时再出 4K/8K，不默认升档"
+        },
+        {
+            "id": "delight",
+            "label": "去光处理（delight）已决策",
+            "status": "pass",
+            "detail": "用户问「贴图生成你开不开无光」→ 按 skill 决策表定为开 Remove Lighting（手搓/风格化路线，开 delight 才拿得到干净 baseColor），实际以 ON 提交",
+            "how": null
+        },
+        {
+            "id": "pbr",
+            "label": "PBR 槽位完整性",
+            "status": "partial",
+            "detail": "主判词 PBR_INCOMPLETE：缺 metalRough/normal/emissive/occlusion。本仓走手搓贴图，本次不要求 PBR，属预期",
+            "how": "需要 PBR 时单独再出一套四件套"
+        },
+        {
+            "id": "fv_seam_slip",
+            "label": "接缝错位",
+            "status": "pending",
+            "detail": "机器侧：无 UV 重叠证据（uv_overlap=1.000 = 无镜像互叠）。人眼：侧面看前襟/下摆接缝略糊，是否为错位待用户判定",
+            "how": "看 .work/viewcompare-tex 的 side 列"
+        },
+        {
+            "id": "fv_color_shift",
+            "label": "颜色跑位",
+            "status": "pending",
+            "detail": "机器侧无；人眼：腰际有一圈偏浅的横带（疑似 UV 带被摊薄），是否算跑位待用户判定",
+            "how": "看 front 列腰际"
+        },
+        {
+            "id": "fv_crosstalk",
+            "label": "串色（非对称互叠）",
+            "status": "pending",
+            "detail": "待用户目检：发梢/领口/袖口是否有异色串入",
+            "how": null
+        },
+        {
+            "id": "fv_blur_area",
+            "label": "糊（低密度岛合计面积）",
+            "status": "pending",
+            "detail": "待用户目检：裙格纹偏碎、侧面接缝略糊。密度极差可用 uv_area_budget.py 补数（需带 vt 的 OBJ）",
+            "how": null
+        },
+        {
+            "id": "fv_fourview_consist",
+            "label": "四视图一致性",
+            "status": "pending",
+            "detail": "四视图复核已出（正/背/侧 + 参考）：配色、裙格纹、白袜棕鞋与立绘一致；待用户定性",
+            "how": "看 .work/viewcompare-tex/view_compare_grid.png"
+        }
+    ]
+}

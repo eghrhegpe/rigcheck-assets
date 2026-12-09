@@ -1,0 +1,82 @@
+{
+    "schema": "s35-bridge-check/v1",
+    "asset": "千恋万花-鞍马小春",
+    "outfit": "甜品店服",
+    "updated": "2026-12-08",
+    "note": "2026-12-08 首轮：v2 走完 S4a（20 积分/78.5%）→ S5a（2K/10 积分）→ 入库。五项 fv_* 已经用户三态回答：接缝 partial（目检通过、无数值）、颜色跑位/串色/糊/四视图一致 pass；糊的密度极差 9.5x 记为已知局限而非返工理由（用户口径「tripo 的图最懂 tripo」）。宽袖板状、和服手臂缺失属生成侧造型缺口，交 s2/手搓，不在贴图阶段解。",
+    "authoritative_source": "生成源（tripo3d-p2）/贴图生成（2K）/全身/小春六花-甜品店服-全身-v2-2k.glb",
+    "authoritative_preview": ".work/tripo_image_mode_2026-12-08/tex_v2_2k_4view.png",
+    "uv_reading": "生成源（tripo3d-p2）/贴图生成（2K）/全身/小春六花-甜品店服-全身-v2-uv.obj（uv_peek：vt 31,728 / 岛 416 / degenerate_vt 0）",
+    "checks": [
+        {
+            "id": "uv_saved",
+            "label": "UV 布局已生成并落盘",
+            "status": "pass",
+            "detail": "网页 Smart UV 展开后 Save，导出 全身-v2-uv.fbx（入库 智能网格/全身/）。glb 复读 vt=31,819、岛 416（glb_uv_peek rev 2026-12-01b），与白模几何一致（三角 51,272 / 顶点 26,580）",
+            "how": null
+        },
+        {
+            "id": "utilization",
+            "label": "UV 空间利用率已记录",
+            "status": "pass",
+            "detail": "网页 UV 面板读数 78.5%；只用了首发展开，未点免费重试（3 次未消耗）",
+            "how": null
+        },
+        {
+            "id": "texture_res",
+            "label": "贴图分辨率档位已定",
+            "status": "partial",
+            "detail": "2K（10 积分）已落盘：2048×2048 POT✓、materials=1/textures=1/images=1/external=0、显存≈16MB。8K（30 积分）未出。档位按用户口径定 2K（4K/8K 只走特写/贴图迁移）",
+            "how": "需要特写或贴图迁移时再出 4K/8K，不默认升档"
+        },
+        {
+            "id": "delight",
+            "label": "去光处理（delight）已决策",
+            "status": "partial",
+            "detail": "本轮 delight=off（去光处理开关关闭）：保留参考图风格化光照，走手搓/风格化渲染路线。若后续进实时引擎须重跑 delight=on 的底色",
+            "how": "进引擎前重跑一次 delight 开；手搓线保持关"
+        },
+        {
+            "id": "pbr",
+            "label": "PBR 槽位完整性",
+            "status": "partial",
+            "detail": "run.py texture 主判词 PBR_INCOMPLETE：只有 baseColor，缺 metalRough/normal/emissive/occlusion。网页侧四件套可能要走「PBR」或「贴图放大」入口（未实测）。按 delight=off 口径，本轮不补 PBR",
+            "how": "要进引擎再补 PBR，并配 delight=on 底色；手搓线写 known_limits"
+        },
+        {
+            "id": "fv_seam_slip",
+            "label": "接缝错位",
+            "status": "partial",
+            "detail": "2026-12-08 用户目视：看不出接缝错位（原话「很难在无数据的情况下找到错位」），头/服饰区域看着正常。无 seam_slip 数值佐证，属目检通过、数据未验；宽袖板状与和服手臂缺失是造型缺口，不归贴图",
+            "how": "要坐实就跑 seam_slip.py 或截领口/袖口/裙摆局部放大；否则按目检记 partial"
+        },
+        {
+            "id": "fv_color_shift",
+            "label": "颜色跑位",
+            "status": "pass",
+            "detail": "四视图同版导出：正面橙条纹袖+白围裙+褐裙、右视/后视同件同色，未见跨面变色",
+            "how": null
+        },
+        {
+            "id": "fv_crosstalk",
+            "label": "串色（非对称互叠）",
+            "status": "pass",
+            "detail": "用户判「当他过」：裙摆下缘白点、侧腹围裙边缘偏灰归为边缘噪点/低密度糊，不是跨壳串色；UV overlap 0.997 属左右对称镜像叠放，不构成串色",
+            "how": null
+        },
+        {
+            "id": "fv_blur_area",
+            "label": "糊（低密度岛合计面积）",
+            "status": "pass",
+            "detail": "用户判「眼睛都不糊…tripo 的图最懂 tripo，够用」→ 2K 基线直接进手搓，不重展、不升 4K。数值已知局限：median 10,224 px/m，p90/p10=9.5x，大岛最糊 3,047.6 px/m；同源 UV+贴图互补，视觉未暴露",
+            "how": "手搓时优先修袖板与裙摆大面；若放大特写暴露糊再起 4K 只补该件"
+        },
+        {
+            "id": "fv_fourview_consist",
+            "label": "四视图一致性",
+            "status": "pass",
+            "detail": "用户判「完整」：正/右/背/斜前四向部件、花纹、分色同版，无换版混用",
+            "how": null
+        }
+    ]
+}
