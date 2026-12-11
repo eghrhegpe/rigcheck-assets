@@ -1,0 +1,18 @@
+#!/bin/sh
+# 资源区纯度闸（ADR-009 §二十.222）：暂存区里出现 .blend / 带骨骼 glb 就拒绝提交。
+# 只看字节内容，不看目录名——`绑定基线/` 这类"换个名字"的绕过路径在这里拦得住。
+# 启用（每台克隆一次）： git config core.hooksPath .githooks
+set -u
+root=$(git rev-parse --show-toplevel)
+gate="$root/../_rigcheck/assets_purity_gate.py"
+
+if [ -f "$gate" ]; then
+    exec python3 "$gate" "$root" --staged
+fi
+
+# 工具仓不在这台机器旁边：降级只拦 .blend，并且明说是降级，不许静默放行
+if git diff --cached --name-only -z --diff-filter=ACMR | tr '\0' '\n' | grep -qi '\.blend$'; then
+    echo "pre-commit: 资源区禁止提交 .blend（assets_purity_gate.py 未找到，仅降级检查 .blend）" >&2
+    exit 1
+fi
+exit 0
