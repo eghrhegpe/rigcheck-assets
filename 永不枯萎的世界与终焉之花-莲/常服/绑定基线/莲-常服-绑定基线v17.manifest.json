@@ -88,8 +88,8 @@
   ],
   "vrm": {
     "file": "莲-常服-绑定基线v17.vrm.glb",
-    "size_bytes": 4819364,
-    "sha256": "5cc96c3290717e11",
+    "size_bytes": 4827652,
+    "sha256": "e8a0830245906a76",
     "spec": "1.0",
     "humanoid_bones": 19,
     "human_bones": [
@@ -115,6 +115,29 @@
     ],
     "springs": 0,
     "colliders": 0,
-    "note": "VRMC_vrm 由 vrm_patch.py 注入（插件 3.x 在 Blender 5.2 导出器上不写扩展）"
+    "note": "VRMC_vrm 由 vrm_patch.py 注入（插件 3.x 在 Blender 5.2 导出器上不写扩展）",
+    "spring": {
+      "extension": "VRMC_springBone",
+      "specVersion": "1.0",
+      "chains": 29,
+      "joints": 64,
+      "colliders": 0,
+      "preset": "mid (stiffness 1.8→1.0 沿链递减, dragForce 0.55, gravityPower 0.18, hitRadius 0.01)",
+      "measured": {
+        "tool": "three-vrm 3.6.1 headless, drive hips +20° Z, dt 1/60, 180 frames",
+        "chains_measured": 29,
+        "overshoot_vs_rigid_mm": {
+          "median": 14.57,
+          "max": 28.68,
+          "min": -0.0
+        },
+        "settle_frame": {
+          "median": 67,
+          "max": 72
+        },
+        "droop_mm_max": 7.73
+      },
+      "note": "发链 29/64 节；裙为髋刚体无骨，未挂 spring"
+    }
   }
 }
