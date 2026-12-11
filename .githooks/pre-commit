@@ -4,6 +4,10 @@
 # 启用（每台克隆一次）： git config core.hooksPath .githooks
 set -u
 root=$(git rev-parse --show-toplevel)
+
+# 后门留痕（ADR-009 §二十.226）：本仓没有 SKIP 概念，只用于让 post-commit 判断"这次闸跑过没有"
+_bl="$root/../_rigcheck/hooks/bypass_log.py"
+[ -f "$_bl" ] && python3 "$_bl" pre --root "$root" --log "$root/.git/precommit_skips.log" >/dev/null 2>&1
 gate="$root/../_rigcheck/assets_purity_gate.py"
 
 if [ -f "$gate" ]; then
