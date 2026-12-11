@@ -1,0 +1,7 @@
+#!/bin/sh
+# 提交后反查（ADR-009 §二十.226）：--no-verify 会跳过 pre-commit，这里补记 BYPASS。
+# 日志落 .git/ 内（本仓 .gitignore 不放行任何非资产件，写根目录会变成脏工作树）。
+root=$(git rev-parse --show-toplevel) || exit 0
+bl="$root/../_rigcheck/hooks/bypass_log.py"
+[ -f "$bl" ] || exit 0
+exec python3 "$bl" post --root "$root" --log "$root/.git/precommit_skips.log"
