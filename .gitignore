@@ -1,5 +1,9 @@
 _rigcheck/
 **/.work/
+# 12-11（§二十.222）：绑定产物一律不进资源区。目录名黑名单只是第一道；
+# v17/v19/v20 当年放在 `绑定基线/` 就绕过去了，内容闸 `_rigcheck/assets_purity_gate.py` 才是硬门。
 **/绑定成品/
+**/绑定基线/
+*.blend
 *.blend1
 preview/
