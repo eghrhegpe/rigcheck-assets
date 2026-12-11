@@ -15,3 +15,13 @@ git config --get core.hooksPath   # 应回 .githooks
 临时绕过（明确知道自己在干什么）：`git commit --no-verify`——这条会写进 ADR 会被人问，别习惯性用。
 
 手动全量体检：`python3 ../_rigcheck/assets_purity_gate.py`（不带 `--staged`）。
+
+## 六仓体检（一条命令，别只盯本仓）
+
+```sh
+python3 ../_rigcheck/run.py hooks          # 只体检
+python3 ../_rigcheck/run.py hooks --fix    # 补 hooksPath / 执行位，修完重读
+```
+
+状态口径：`VERSIONED_OK` / `VERSIONED_NOT_CONFIGURED` / `VERSIONED_NOT_EXECUTABLE`（后两者 FAIL）/
+`LOCAL_ONLY` / `NONE`（WARN，不影响退码）。详见 ADR-009 §二十.224。
