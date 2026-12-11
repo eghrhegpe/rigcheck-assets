@@ -85,5 +85,36 @@
     "103 个 tripo_part_N_material 未合并，GLB 内 103 primitive",
     "无 VRM humanoid 映射（骨名 DEF-*），VRM 1.0 导出需先建映射",
     "8 个 DOF 未覆盖：腕/手、锁骨前伸/旋转、上臂外旋、大腿内外旋、足内外翻"
-  ]
+  ],
+  "vrm": {
+    "file": "莲-常服-绑定基线v17.vrm.glb",
+    "size_bytes": 4819364,
+    "sha256": "5cc96c3290717e11",
+    "spec": "1.0",
+    "humanoid_bones": 19,
+    "human_bones": [
+      "chest",
+      "head",
+      "hips",
+      "leftFoot",
+      "leftHand",
+      "leftLowerArm",
+      "leftLowerLeg",
+      "leftShoulder",
+      "leftUpperArm",
+      "leftUpperLeg",
+      "neck",
+      "rightFoot",
+      "rightHand",
+      "rightLowerArm",
+      "rightLowerLeg",
+      "rightShoulder",
+      "rightUpperArm",
+      "rightUpperLeg",
+      "spine"
+    ],
+    "springs": 0,
+    "colliders": 0,
+    "note": "VRMC_vrm 由 vrm_patch.py 注入（插件 3.x 在 Blender 5.2 导出器上不写扩展）"
+  }
 }
