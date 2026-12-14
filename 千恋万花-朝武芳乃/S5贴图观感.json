@@ -2,8 +2,8 @@
     "schema": "s35-bridge-check/v1",
     "asset": "千恋万花-朝武芳乃",
     "outfit": "私服",
-    "updated": "2026-12-06",
-    "note": "人工确认的 S3.5（UV→贴图桥）状态；GUI 只展示，不自动宣布通过。判据出处：skill/references/web-uv-texture.md 停止条件 + s3.5-texture.md 四视图观感五项。status=pass/missing/partial/na；how 是补法，不是命令清单。2026-12-01 深夜：网页版导出误写「居家服」已改为「私服-v4-2k/4k」，FBX 内部纹理路径同步改写；2K PBR 四图已到手，4K PBR 待重出。2026-12-04：旧版 fourview 汇总项按 skill 五项清单拆成 fv_* 逐项 id（docs/1007），五项均未做，待贴图落盘后逐项问用户写回。",
+    "updated": "2026-12-14",
+    "note": "人工确认的 S3.5（UV→贴图桥）状态；GUI 只展示，不自动宣布通过。判据出处：skill/references/web-uv-texture.md 停止条件 + s3.5-texture.md 四视图观感五项。status=pass/missing/partial/na；how 是补法，不是命令清单。2026-12-01 深夜：网页版导出误写「居家服」已改为「私服-v4-2k/4k」，FBX 内部纹理路径同步改写；2K PBR 四图已到手，4K PBR 待重出。2026-12-04：旧版 fourview 汇总项按 skill 五项清单拆成 fv_* 逐项 id（docs/1007），五项均未做，待贴图落盘后逐项问用户写回。 2026-12-14：原「居家服」错名件的取证结论——与 私服-v4-4k.obj 逐顶点 0 偏差、基色与私服 4K 基色签名 0 距离、包围盒一致，内容一直是私服；系 Tripo 网页版导出沿用上一个项目名所致。已改名 私服-v4-4k 并重指 mtl，4K PBR 无需重出。",
     "authoritative_source": "私服/生成源（tripo3d-p2）/智能UV/朝武芳乃-私服-v4-uv.glb",
     "authoritative_preview": "私服/生成源（tripo3d-p2）/智能UV/uv-layout.png",
     "uv_reading": "_rigcheck/reports/uv/千恋万花-朝武芳乃/fangnai_sifu_v4_uv.json",
@@ -33,7 +33,7 @@
             "id": "texture_res",
             "label": "贴图分辨率档位已定",
             "status": "partial",
-            "detail": "basecolor 2K+4K 两档已归档：私服/生成源（tripo3d-p2）/贴图生成（2K）/朝武芳乃-私服-v4-2k.* 与 贴图生成（4K）/朝武芳乃-私服-v4-4k.*；档位未最终拍板。原错名「居家服」已修，FBX 内嵌路径同步，2K MTL 已补 map_Kd；2K PBR 四图已齐。UV 岛 390、texel 极差 10.4x（反投不可）",
+            "detail": "basecolor 2K+4K 两档已归档：私服/生成源（tripo3d-p2）/贴图生成（2K）/朝武芳乃-私服-v4-2k.* 与 贴图生成（4K）/朝武芳乃-私服-v4-4k.*；档位未最终拍板（2026-12-14 复核：4K 四通道已在 4Kpbr 包内）。原错名「居家服」已修，FBX 内嵌路径同步，2K MTL 已补 map_Kd；2K PBR 四图已齐。UV 岛 390、texel 极差 10.4x（反投不可）",
             "how": "按 2K/4K/8K 决策表定档（常规角色 4K）；UV 碎则先重展，别加分辨率"
         },
         {
@@ -46,9 +46,9 @@
         {
             "id": "pbr_set",
             "label": "PBR 四件套已落盘",
-            "status": "partial",
-            "detail": "2K PBR 四张已落盘：私服/生成源（tripo3d-p2）/贴图生成（2Kpbr）/朝武芳乃-私服-v4_2K_{basecolor,normal,roughness,metallic}.jpg；GLB images=3。4Kpbr 目录仍是旧「居家服」件，不能当私服 4K。",
-            "how": "确认 4K PBR 是否重出；当前 2K PBR 已用于 UV 双视图 3D 贴图"
+            "status": "pass",
+            "detail": "4K PBR 四张 4096²：私服/生成源（tripo3d-p2）/贴图生成（4Kpbr）/朝武芳乃-私服-v4_{basecolor,normal,roughness,metallic}.jpg；2K PBR 四张 2048²：贴图生成（2Kpbr）/朝武芳乃-私服-v4_{同四通道}.jpg。原「居家服」错名件经逐顶点比对确认是私服本件，已改名 私服-v4-4k（obj/glb/mtl 同步，mtl 四条 map_* 重指）。",
+            "how": null
         },
         {
             "id": "fv_seam_slip",
