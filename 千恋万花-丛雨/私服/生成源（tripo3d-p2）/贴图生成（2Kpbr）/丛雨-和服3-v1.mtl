@@ -8,12 +8,12 @@ Ke 0.00000000 0.00000000 0.00000000
 Tf 0.00000000 0.00000000 0.00000000
 d 1.00000000
 illum 1
-map_Kd 丛雨-和服3-v1_丛雨-和服3_basecolor.jpg
-map_Kn 丛雨-和服3-v1_丛雨-和服3_normal.jpg
-norm 丛雨-和服3-v1_丛雨-和服3_normal.jpg
-map_Bump -bm 1.000000 丛雨-和服3-v1_丛雨-和服3_normal.jpg
-bump -bm 1.000000 丛雨-和服3-v1_丛雨-和服3_normal.jpg
+map_Kd 丛雨-和服3-v1_basecolor.jpg
+map_Kn 丛雨-和服3-v1_normal.jpg
+norm 丛雨-和服3-v1_normal.jpg
+map_Bump -bm 1.000000 丛雨-和服3-v1_normal.jpg
+bump -bm 1.000000 丛雨-和服3-v1_normal.jpg
 
-map_Pr 丛雨-和服3-v1_丛雨-和服3_roughness.jpg
-map_Pm 丛雨-和服3-v1_丛雨-和服3_metallic.jpg
+map_Pr 丛雨-和服3-v1_roughness.jpg
+map_Pm 丛雨-和服3-v1_metallic.jpg
 

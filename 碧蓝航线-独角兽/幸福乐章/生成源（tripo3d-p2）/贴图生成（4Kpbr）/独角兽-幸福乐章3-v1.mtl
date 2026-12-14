@@ -8,12 +8,12 @@ Ke 0.00000000 0.00000000 0.00000000
 Tf 0.00000000 0.00000000 0.00000000
 d 1.00000000
 illum 1
-map_Kd 独角兽-幸福乐章3-v1_独角兽-幸福乐章3_basecolor.jpg
-map_Kn 独角兽-幸福乐章3-v1_独角兽-幸福乐章3_normal.jpg
-norm 独角兽-幸福乐章3-v1_独角兽-幸福乐章3_normal.jpg
-map_Bump -bm 1.000000 独角兽-幸福乐章3-v1_独角兽-幸福乐章3_normal.jpg
-bump -bm 1.000000 独角兽-幸福乐章3-v1_独角兽-幸福乐章3_normal.jpg
+map_Kd 独角兽-幸福乐章3-v1_basecolor.jpg
+map_Kn 独角兽-幸福乐章3-v1_normal.jpg
+norm 独角兽-幸福乐章3-v1_normal.jpg
+map_Bump -bm 1.000000 独角兽-幸福乐章3-v1_normal.jpg
+bump -bm 1.000000 独角兽-幸福乐章3-v1_normal.jpg
 
-map_Pr 独角兽-幸福乐章3-v1_独角兽-幸福乐章3_roughness.jpg
-map_Pm 独角兽-幸福乐章3-v1_独角兽-幸福乐章3_metallic.jpg
+map_Pr 独角兽-幸福乐章3-v1_roughness.jpg
+map_Pm 独角兽-幸福乐章3-v1_metallic.jpg
 

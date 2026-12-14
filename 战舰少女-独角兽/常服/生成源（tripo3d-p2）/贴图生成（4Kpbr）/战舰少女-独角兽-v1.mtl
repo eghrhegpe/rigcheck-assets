@@ -8,12 +8,12 @@ Ke 0.00000000 0.00000000 0.00000000
 Tf 0.00000000 0.00000000 0.00000000
 d 1.00000000
 illum 1
-map_Kd 战舰少女-独角兽-v1_战舰少女-独角兽_basecolor.jpg
-map_Kn 战舰少女-独角兽-v1_战舰少女-独角兽_normal.jpg
-norm 战舰少女-独角兽-v1_战舰少女-独角兽_normal.jpg
-map_Bump -bm 1.000000 战舰少女-独角兽-v1_战舰少女-独角兽_normal.jpg
-bump -bm 1.000000 战舰少女-独角兽-v1_战舰少女-独角兽_normal.jpg
+map_Kd 战舰少女-独角兽-v1_basecolor.jpg
+map_Kn 战舰少女-独角兽-v1_normal.jpg
+norm 战舰少女-独角兽-v1_normal.jpg
+map_Bump -bm 1.000000 战舰少女-独角兽-v1_normal.jpg
+bump -bm 1.000000 战舰少女-独角兽-v1_normal.jpg
 
-map_Pr 战舰少女-独角兽-v1_战舰少女-独角兽_roughness.jpg
-map_Pm 战舰少女-独角兽-v1_战舰少女-独角兽_metallic.jpg
+map_Pr 战舰少女-独角兽-v1_roughness.jpg
+map_Pm 战舰少女-独角兽-v1_metallic.jpg
 

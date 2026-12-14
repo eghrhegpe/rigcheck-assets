@@ -8,11 +8,11 @@ Ke 0.00000000 0.00000000 0.00000000
 Tf 0.00000000 0.00000000 0.00000000
 d 1.00000000
 illum 1
-map_Kd 常陆茉子-休闲服-v1su_4K_basecolor.jpg
-map_Kn 常陆茉子-休闲服-v1su_4K_normal.jpg
-norm 常陆茉子-休闲服-v1su_4K_normal.jpg
-map_Bump -bm 1.000000 常陆茉子-休闲服-v1su_4K_normal.jpg
-bump -bm 1.000000 常陆茉子-休闲服-v1su_4K_normal.jpg
-map_Pr 常陆茉子-休闲服-v1su_4K_roughness.jpg
-map_Pm 常陆茉子-休闲服-v1su_4K_metallic.jpg
+map_Kd 常陆茉子-休闲服-v1su_basecolor.jpg
+map_Kn 常陆茉子-休闲服-v1su_normal.jpg
+norm 常陆茉子-休闲服-v1su_normal.jpg
+map_Bump -bm 1.000000 常陆茉子-休闲服-v1su_normal.jpg
+bump -bm 1.000000 常陆茉子-休闲服-v1su_normal.jpg
+map_Pr 常陆茉子-休闲服-v1su_roughness.jpg
+map_Pm 常陆茉子-休闲服-v1su_metallic.jpg
 

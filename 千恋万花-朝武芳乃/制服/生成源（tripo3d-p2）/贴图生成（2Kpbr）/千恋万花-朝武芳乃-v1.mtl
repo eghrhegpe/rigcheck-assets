@@ -8,11 +8,11 @@ Ke 0.00000000 0.00000000 0.00000000
 Tf 0.00000000 0.00000000 0.00000000
 d 1.00000000
 illum 1
-map_Kd 千恋万花-朝武芳乃-v1_千恋万花-朝武芳乃_basecolor.jpg
-map_Kn 千恋万花-朝武芳乃-v1_千恋万花-朝武芳乃_normal.jpg
-norm 千恋万花-朝武芳乃-v1_千恋万花-朝武芳乃_normal.jpg
-map_Bump -bm 1.000000 千恋万花-朝武芳乃-v1_千恋万花-朝武芳乃_normal.jpg
-bump -bm 1.000000 千恋万花-朝武芳乃-v1_千恋万花-朝武芳乃_normal.jpg
-map_Pr 千恋万花-朝武芳乃-v1_千恋万花-朝武芳乃_roughness.jpg
-map_Pm 千恋万花-朝武芳乃-v1_千恋万花-朝武芳乃_metallic.jpg
+map_Kd 千恋万花-朝武芳乃-v1_basecolor.jpg
+map_Kn 千恋万花-朝武芳乃-v1_normal.jpg
+norm 千恋万花-朝武芳乃-v1_normal.jpg
+map_Bump -bm 1.000000 千恋万花-朝武芳乃-v1_normal.jpg
+bump -bm 1.000000 千恋万花-朝武芳乃-v1_normal.jpg
+map_Pr 千恋万花-朝武芳乃-v1_roughness.jpg
+map_Pm 千恋万花-朝武芳乃-v1_metallic.jpg
 

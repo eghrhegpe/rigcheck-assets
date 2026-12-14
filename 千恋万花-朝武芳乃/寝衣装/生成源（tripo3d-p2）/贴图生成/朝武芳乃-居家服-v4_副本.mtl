@@ -8,11 +8,11 @@ Ke 0.00000000 0.00000000 0.00000000
 Tf 0.00000000 0.00000000 0.00000000
 d 1.00000000
 illum 1
-map_Kd 朝武芳乃-居家服-v4_副本_basecolor.jpg
-map_Kn 朝武芳乃-居家服-v4_副本_normal.png
-norm 朝武芳乃-居家服-v4_副本_normal.png
-map_Bump -bm 1.000000 朝武芳乃-居家服-v4_副本_normal.png
-bump -bm 1.000000 朝武芳乃-居家服-v4_副本_normal.png
-map_Pr 朝武芳乃-居家服-v4_副本_roughness.jpg
-map_Pm 朝武芳乃-居家服-v4_副本_metallic.jpg
+map_Kd ../贴图生成（2Kpbr-基色4K）/../贴图生成（2Kpbr-基色4K-粗糙4K-金属4K）/朝武芳乃-居家服-v4_basecolor.jpg
+map_Kn ../贴图生成（2Kpbr-基色4K）/../贴图生成（2Kpbr-基色4K-粗糙4K-金属4K）/朝武芳乃-居家服-v4_normal.png
+norm ../贴图生成（2Kpbr-基色4K）/../贴图生成（2Kpbr-基色4K-粗糙4K-金属4K）/朝武芳乃-居家服-v4_normal.png
+map_Bump -bm 1.000000 ../贴图生成（2Kpbr-基色4K）/../贴图生成（2Kpbr-基色4K-粗糙4K-金属4K）/朝武芳乃-居家服-v4_normal.png
+bump -bm 1.000000 ../贴图生成（2Kpbr-基色4K）/../贴图生成（2Kpbr-基色4K-粗糙4K-金属4K）/朝武芳乃-居家服-v4_normal.png
+map_Pr ../贴图生成（2Kpbr-基色4K）/../贴图生成（2Kpbr-基色4K-粗糙4K-金属4K）/朝武芳乃-居家服-v4_roughness.jpg
+map_Pm ../贴图生成（2Kpbr-基色4K）/../贴图生成（2Kpbr-基色4K-粗糙4K-金属4K）/朝武芳乃-居家服-v4_metallic.jpg
 

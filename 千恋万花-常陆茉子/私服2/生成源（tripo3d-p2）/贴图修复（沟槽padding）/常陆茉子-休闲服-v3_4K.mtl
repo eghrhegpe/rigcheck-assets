@@ -8,11 +8,11 @@ Ke 0.00000000 0.00000000 0.00000000
 Tf 0.00000000 0.00000000 0.00000000
 d 1.00000000
 illum 1
-map_Kd 常陆茉子-休闲服-v3_4K_basecolor.jpg
-map_Kn 常陆茉子-休闲服-v3_4K_normal.jpg
-norm 常陆茉子-休闲服-v3_4K_normal.jpg
-map_Bump -bm 1.000000 常陆茉子-休闲服-v3_4K_normal.jpg
-bump -bm 1.000000 常陆茉子-休闲服-v3_4K_normal.jpg
-map_Pr 常陆茉子-休闲服-v3_4K_roughness.jpg
-map_Pm 常陆茉子-休闲服-v3_4K_metallic.jpg
+map_Kd ../贴图修复（4Kpbr-沟槽padding）/常陆茉子-休闲服-v3_basecolor.jpg
+map_Kn ../贴图修复（4Kpbr-沟槽padding）/常陆茉子-休闲服-v3_normal.jpg
+norm ../贴图修复（4Kpbr-沟槽padding）/常陆茉子-休闲服-v3_normal.jpg
+map_Bump -bm 1.000000 ../贴图修复（4Kpbr-沟槽padding）/常陆茉子-休闲服-v3_normal.jpg
+bump -bm 1.000000 ../贴图修复（4Kpbr-沟槽padding）/常陆茉子-休闲服-v3_normal.jpg
+map_Pr ../贴图修复（4Kpbr-沟槽padding）/常陆茉子-休闲服-v3_roughness.jpg
+map_Pm ../贴图修复（4Kpbr-沟槽padding）/常陆茉子-休闲服-v3_metallic.jpg
 

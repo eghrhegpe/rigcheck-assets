@@ -8,11 +8,11 @@ Ke 0.00000000 0.00000000 0.00000000
 Tf 0.00000000 0.00000000 0.00000000
 d 1.00000000
 illum 1
-map_Kd 朝武芳乃-居家服-v4_4K_basecolor.jpg
-map_Kn 朝武芳乃-居家服-v4_4K_normal.jpg
-norm 朝武芳乃-居家服-v4_4K_normal.jpg
-map_Bump -bm 1.000000 朝武芳乃-居家服-v4_4K_normal.jpg
-bump -bm 1.000000 朝武芳乃-居家服-v4_4K_normal.jpg
-map_Pr 朝武芳乃-居家服-v4_4K_roughness.jpg
-map_Pm 朝武芳乃-居家服-v4_4K_metallic.jpg
+map_Kd 朝武芳乃-居家服-v4_basecolor.jpg
+map_Kn 朝武芳乃-居家服-v4_normal.jpg
+norm 朝武芳乃-居家服-v4_normal.jpg
+map_Bump -bm 1.000000 朝武芳乃-居家服-v4_normal.jpg
+bump -bm 1.000000 朝武芳乃-居家服-v4_normal.jpg
+map_Pr 朝武芳乃-居家服-v4_roughness.jpg
+map_Pm 朝武芳乃-居家服-v4_metallic.jpg
 

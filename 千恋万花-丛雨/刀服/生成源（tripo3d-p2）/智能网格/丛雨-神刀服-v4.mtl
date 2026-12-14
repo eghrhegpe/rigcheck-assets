@@ -8,11 +8,11 @@ Ke 0.00000000 0.00000000 0.00000000
 Tf 0.00000000 0.00000000 0.00000000
 d 1.00000000
 illum 1
-map_Kd 丛雨-神刀服-v4_basecolor.jpg
-map_Kn 丛雨-神刀服-v4_normal.jpg
-norm 丛雨-神刀服-v4_normal.jpg
-map_Bump 丛雨-神刀服-v4_normal.jpg
-bump -bm 1.000000 丛雨-神刀服-v4_normal.jpg
-map_Pr 丛雨-神刀服-v4_roughness.jpg
-map_Pm 丛雨-神刀服-v4_metallic.jpg
+map_Kd ../贴图生成（2Kpbr）/丛雨-神刀服-v4_basecolor.jpg
+map_Kn ../贴图生成（2Kpbr）/丛雨-神刀服-v4_normal.jpg
+norm ../贴图生成（2Kpbr）/丛雨-神刀服-v4_normal.jpg
+map_Bump ../贴图生成（2Kpbr）/丛雨-神刀服-v4_normal.jpg
+bump -bm 1.000000 ../贴图生成（2Kpbr）/丛雨-神刀服-v4_normal.jpg
+map_Pr ../贴图生成（2Kpbr）/丛雨-神刀服-v4_roughness.jpg
+map_Pm ../贴图生成（2Kpbr）/丛雨-神刀服-v4_metallic.jpg
 

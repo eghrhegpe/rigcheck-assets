@@ -8,11 +8,11 @@ Ke 0.00000000 0.00000000 0.00000000
 Tf 0.00000000 0.00000000 0.00000000
 d 1.00000000
 illum 1
-map_Kd 小春六花-甜品店服-头4-v8-2k_basecolor.jpg
-map_Kn 小春六花-甜品店服-头4-v8-2k_normal.jpg
-norm 小春六花-甜品店服-头4-v8-2k_normal.jpg
-map_Bump -bm 1.000000 小春六花-甜品店服-头4-v8-2k_normal.jpg
-bump -bm 1.000000 小春六花-甜品店服-头4-v8-2k_normal.jpg
-map_Pr 小春六花-甜品店服-头4-v8-2k_roughness.jpg
-map_Pm 小春六花-甜品店服-头4-v8-2k_metallic.jpg
+map_Kd 小春六花-甜品店服-下2-v2_basecolor-r2.jpg
+map_Kn 小春六花-甜品店服-下2-v2_normal-r2.jpg
+norm 小春六花-甜品店服-下2-v2_normal-r2.jpg
+map_Bump -bm 1.000000 小春六花-甜品店服-下2-v2_normal-r2.jpg
+bump -bm 1.000000 小春六花-甜品店服-下2-v2_normal-r2.jpg
+map_Pr 小春六花-甜品店服-下2-v2_roughness-r2.jpg
+map_Pm 小春六花-甜品店服-下2-v2_metallic-r2.jpg
 

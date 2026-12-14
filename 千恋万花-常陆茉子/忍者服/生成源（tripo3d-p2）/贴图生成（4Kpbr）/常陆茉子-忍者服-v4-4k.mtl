@@ -8,11 +8,11 @@ Ke 0.00000000 0.00000000 0.00000000
 Tf 0.00000000 0.00000000 0.00000000
 d 1.00000000
 illum 1
-map_Kd 常陆茉子-忍者服-v4-4k_basecolor.jpg
-map_Kn 常陆茉子-忍者服-v4-4k_normal.jpg
-norm 常陆茉子-忍者服-v4-4k_normal.jpg
-map_Bump -bm 1.000000 常陆茉子-忍者服-v4-4k_normal.jpg
-bump -bm 1.000000 常陆茉子-忍者服-v4-4k_normal.jpg
-map_Pr 常陆茉子-忍者服-v4-4k_roughness.jpg
-map_Pm 常陆茉子-忍者服-v4-4k_metallic.jpg
+map_Kd 常陆茉子-忍者服-v4_basecolor.jpg
+map_Kn 常陆茉子-忍者服-v4_normal.jpg
+norm 常陆茉子-忍者服-v4_normal.jpg
+map_Bump -bm 1.000000 常陆茉子-忍者服-v4_normal.jpg
+bump -bm 1.000000 常陆茉子-忍者服-v4_normal.jpg
+map_Pr 常陆茉子-忍者服-v4_roughness.jpg
+map_Pm 常陆茉子-忍者服-v4_metallic.jpg
 
