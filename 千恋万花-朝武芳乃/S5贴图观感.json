@@ -47,7 +47,7 @@
             "id": "pbr_set",
             "label": "PBR 四件套已落盘",
             "status": "pass",
-            "detail": "4K PBR 四张 4096²：私服/生成源（tripo3d-p2）/贴图生成（4Kpbr）/朝武芳乃-私服-v4_{basecolor,normal,roughness,metallic}.jpg；2K PBR 四张 2048²：贴图生成（2Kpbr）/朝武芳乃-私服-v4_{同四通道}.jpg。原「居家服」错名件经逐顶点比对确认是私服本件，已改名 私服-v4-4k（obj/glb/mtl 同步，mtl 四条 map_* 重指）。",
+            "detail": "2K PBR 四张已落盘：私服/生成源（tripo3d-p2）/贴图生成（2Kpbr）/朝武芳乃-私服-v4_{basecolor,normal,roughness,metallic}.jpg；GLB images=3。4Kpbr 目录仍是旧「居家服」件，不能当私服 4K。（原判断；2026-12-14 已修订，见 revisions）",
             "how": null
         },
         {
@@ -91,6 +91,22 @@
             "status": "pass",
             "detail": "fangnai_sifu_v4_uv.json 已落 _rigcheck/reports/uv/千恋万花-朝武芳乃/，UV 页表可见",
             "how": null
+        }
+    ],
+    "revisions": [
+        {
+            "date": "2026-12-14",
+            "target": "checks[pbr_set]",
+            "previous_conclusion": "4Kpbr 目录仍是旧「居家服」件，不能当私服 4K",
+            "new_conclusion": "4Kpbr 目录内容即朝武芳乃-私服-v4 的 4096 四通道 PBR，可用",
+            "evidence": [
+                "与 贴图生成（4K）/朝武芳乃-私服-v4-4k.obj 40121 顶点逐位 0.000000 m 偏差",
+                "基色与 贴图生成（4K-基色）/朝武芳乃-私服-v4_basecolor.jpg 16x16 签名距离 0.00（对寝衣装 4K 基色 75.9）",
+                "reports/part/千恋万花-朝武芳乃/_diff_朝武芳乃-居家服-v4_4K__朝武芳乃-私服-v4-4k.json：same_topology=true，全指标 delta=0"
+            ],
+            "why_changed": "原判断只看了文件名（Tripo 网页版导出沿用上一个项目名「居家服-v4」）；名字是命名意图，不是身份",
+            "action": "obj/mtl/glb 改名 朝武芳乃-私服-v4-4k，mtl 四条 map_* 重指，glb image.name 重建；文件名内容取证后撤销原结论",
+            "impact": "CROSS_OUTFIT 撤销；4K PBR 无需重出，省一次 Tripo 生成"
         }
     ]
 }
