@@ -1,0 +1,110 @@
+{
+    "schema": "s35-bridge-check/v1",
+    "asset": "犹格索托斯的庭院-特莉波卡",
+    "outfit": "夏日装扮",
+    "updated": "2026-12-16",
+    "note": "2026-12-16：v3 走完 S4a（网页智能 UV 一次展开 20 积分 + 3 次免费重试 R0 72.0/R1 72.8/R2 72.6/R3 72.1%，选 72.8% 保存；导出 特莉波卡-夏日装扮-v3-uv.glb → glb_uv_peek PASS：vt 34,380 / 岛 472 / fill 72.9%）；S5a 2K 底色（2048×2048 RGB JPEG，单张 baseColor，Remove Lighting 按手搓路线取关，未要求 PBR）；四视图 shots（run.py shots --obj，EEVEE 5 视图，自检 7 项全 PASS，contact_sheet.png）交用户目检，用户 2026-12-16 判『验收算是可以』，五项按通过收；观感余量：焊后 472 岛碎岛多（>200 禁采样取色/岛选拆件）、glb degenerate_tri 60 待贴图观感留意。",
+    "authoritative_source": "夏日装扮/生成源（tripo3d-p2）/贴图生成（2K）/特莉波卡-夏日装扮-v3-2k.obj",
+    "authoritative_preview": ".work/shots_2k/contact_sheet.png",
+    "uv_reading": "_rigcheck/reports/uv/犹格索托斯的庭院-特莉波卡/特莉波卡-夏日装扮-v3-2k_uv.json（uv_peek vt=34,260 / 焊后岛 472）；特莉波卡-夏日装扮-v3-uv_uv.json（glb_uv_peek vt=34,380 / 岛 472）",
+    "checks": [
+        {
+            "id": "uv_saved",
+            "label": "UV 布局已生成并落盘",
+            "status": "pass",
+            "detail": "网页智能 UV → 展开（20 积分，5045→5025）→ 3 次免费重试 → 选 R1 72.8% 保存（按钮回落「展开 UV ● 20」）→ 导出 特莉波卡-夏日装扮-v3-uv.glb 1,721,084 B。glb_uv_peek PASS：vt 34,380 / uv_tri 51,600 / 岛 472（>200）/ degenerate_tri 60；2K OBJ uv_peek：vt 34,260 / 焊后岛 472（=UV 件）/ 焊后壳 85 / degenerate_vt 0",
+            "how": null
+        },
+        {
+            "id": "utilization",
+            "label": "UV 空间利用率已记录",
+            "status": "pass",
+            "detail": "网页读数四版：72.0 / 72.8 / 72.6 / 72.1%，选 72.8%；本地 uv_fill_pct 72.9%（uv_area_sum 0.7273）互校一致；四张布局图 uv-layout-72.*.png 全留",
+            "how": null
+        },
+        {
+            "id": "texture_res",
+            "label": "贴图分辨率档位已定",
+            "status": "pass",
+            "detail": "2K（2048×2048 RGB JPEG POT✓，967,002 B）已落盘：贴图生成（2K）/特莉波卡-夏日装扮-v3-2k.{obj,mtl}+_basecolor.jpg；未出 4K/8K（用户口径默认 2K，4K/8K 只走特写/贴图迁移）",
+            "how": null
+        },
+        {
+            "id": "delight",
+            "label": "去光照开关已决定",
+            "status": "pass",
+            "detail": "Remove Lighting = 关（手搓/风格化渲染路线，保留参考图光影）；用户未另指定，按项目先例与默认执行",
+            "how": null
+        },
+        {
+            "id": "pbr",
+            "label": "PBR 槽位完整性",
+            "status": "partial",
+            "detail": "仅 1 张 baseColor；texaudit 判 INCOMPLETE — 有图但凑不齐四通道（只到基色）。本次 2K 直出单张、不要求 PBR，属预期",
+            "how": "需要 PBR 时另出四件套（baseColor/normal/roughness/metallic）"
+        },
+        {
+            "id": "fv_seam_slip",
+            "label": "接缝错位",
+            "status": "pass",
+            "detail": "用户 2026-12-16 目检 contact_sheet：领口/袖口/裙摆无明显错位开口，通过。",
+            "how": null,
+            "verdict": "complete",
+            "verdict_label": "没问题",
+            "verdict_at": "2026-12-16T13:35:00+08:00",
+            "verdict_by": "user",
+            "verdict_note": "用户 2026-12-16：验收算是可以"
+        },
+        {
+            "id": "fv_color_shift",
+            "label": "颜色跑位",
+            "status": "pass",
+            "detail": "用户 2026-12-16 目检四视图：正/侧/背/q34 配色一致，无跑位，通过。",
+            "how": null,
+            "verdict": "complete",
+            "verdict_label": "没问题",
+            "verdict_at": "2026-12-16T13:35:00+08:00",
+            "verdict_by": "user",
+            "verdict_note": "用户 2026-12-16：验收算是可以"
+        },
+        {
+            "id": "fv_crosstalk",
+            "label": "串色（非对称互叠）",
+            "status": "pass",
+            "detail": "用户 2026-12-16 目检：未见发→脸/脖子、肩部等非对称跨壳串色（对称镜像叠放不计），通过。",
+            "how": null,
+            "verdict": "complete",
+            "verdict_label": "没问题",
+            "verdict_at": "2026-12-16T13:35:00+08:00",
+            "verdict_by": "user",
+            "verdict_note": "用户 2026-12-16：验收算是可以"
+        },
+        {
+            "id": "fv_blur_area",
+            "label": "糊（低密度岛合计面积）",
+            "status": "pass",
+            "detail": "用户 2026-12-16 目检：无明显糊区，通过（网图 2K 单张；岛碎为生成端属性）。",
+            "how": null,
+            "verdict": "complete",
+            "verdict_label": "没问题",
+            "verdict_at": "2026-12-16T13:35:00+08:00",
+            "verdict_by": "user",
+            "verdict_note": "用户 2026-12-16：验收算是可以"
+        },
+        {
+            "id": "fv_fourview_consist",
+            "label": "四视图一致性",
+            "status": "pass",
+            "detail": "用户 2026-12-16 目检：整圈四视图部件/花纹/分色同一版，通过（shots 自检 C0–C6 全 PASS，身体镜像 IoU 0.996，配色一致）。",
+            "how": null,
+            "verdict": "complete",
+            "verdict_label": "没问题",
+            "verdict_at": "2026-12-16T13:35:00+08:00",
+            "verdict_by": "user",
+            "verdict_note": "用户 2026-12-16：验收算是可以"
+        }
+    ],
+    "verdict": "pass",
+    "verdict_by": "user",
+    "verdict_at": "2026-12-16"
+}
