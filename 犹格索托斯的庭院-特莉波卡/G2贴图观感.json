@@ -3,7 +3,7 @@
     "asset": "犹格索托斯的庭院-特莉波卡",
     "outfit": "夏日装扮",
     "updated": "2026-12-16",
-    "note": "2026-12-16：v3 走完 S4a（网页智能 UV 一次展开 20 积分 + 3 次免费重试 R0 72.0/R1 72.8/R2 72.6/R3 72.1%，选 72.8% 保存；导出 特莉波卡-夏日装扮-v3-uv.glb → glb_uv_peek PASS：vt 34,380 / 岛 472 / fill 72.9%）；S5a 2K 底色（2048×2048 RGB JPEG，单张 baseColor，Remove Lighting 按手搓路线取关，未要求 PBR）；四视图 shots（run.py shots --obj，EEVEE 5 视图，自检 7 项全 PASS，contact_sheet.png）交用户目检，用户 2026-12-16 判『验收算是可以』，五项按通过收；观感余量：焊后 472 岛碎岛多（>200 禁采样取色/岛选拆件）、glb degenerate_tri 60 待贴图观感留意。",
+    "note": "2026-12-16：v3 走完 G2 网页 UV（网页智能 UV 一次展开 20 积分 + 3 次免费重试 R0 72.0/R1 72.8/R2 72.6/R3 72.1%，选 72.8% 保存；导出 特莉波卡-夏日装扮-v3-uv.glb → glb_uv_peek PASS：vt 34,380 / 岛 472 / fill 72.9%）；G2 网页贴图 2K 底色（2048×2048 RGB JPEG，单张 baseColor，Remove Lighting 按手搓路线取关，未要求 PBR）；四视图 shots（run.py shots --obj，EEVEE 5 视图，自检 7 项全 PASS，contact_sheet.png）交用户目检，用户 2026-12-16 判『验收算是可以』，五项按通过收；观感余量：焊后 472 岛碎岛多（>200 禁采样取色/岛选拆件）、glb degenerate_tri 60 待贴图观感留意。",
     "authoritative_source": "夏日装扮/生成源（tripo3d-p2）/贴图生成（2K）/特莉波卡-夏日装扮-v3-2k.obj",
     "authoritative_preview": ".work/shots_2k/contact_sheet.png",
     "uv_reading": "_rigcheck/reports/uv/犹格索托斯的庭院-特莉波卡/特莉波卡-夏日装扮-v3-2k_uv.json（uv_peek vt=34,260 / 焊后岛 472）；特莉波卡-夏日装扮-v3-uv_uv.json（glb_uv_peek vt=34,380 / 岛 472）",
